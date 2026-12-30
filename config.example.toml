@@ -1,0 +1,23 @@
+# Portions of your portfolio, by ticker (as Yahoo Finance spells them).
+# They are scaled to add up to 100%, so percentages (62.5) or parts (2, 1, 1)
+# both work. Money amounts are refused: nothing over 100, no $ signs.
+[portfolio]
+VTI  = 60
+VXUS = 30
+BND  = 10
+
+[update]
+# Besides at logon: every how many days (1 to 31), and at what time (24 hours).
+# A change takes effect from the next update.
+every_days = 3
+at = "07:00"
+# How many days each update downloads again, to catch dividends and splits.
+refetch_days = 14
+
+[chart]
+# How many years the chart shows, up to today (1 to 5).
+years = 4
+# Color each line green and red by how it had done over the months before
+# each point, and the bars by the last day.
+# colors = true
+# color_months = 3
